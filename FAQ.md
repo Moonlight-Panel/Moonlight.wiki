@@ -7,3 +7,6 @@ Can i migrate from pterodactyl?
 Do i need to install a webserver in order to use moonlight?
 > No. Moonlight comes with Kestrel, the asp.net web server, integrated in its binary. A webserver should not even run on the server when you want to use moonlight default ports
 
+Does moonlight support WHMCS?
+> No. WHMCS is a old and unperformant software we do not want to support. Moonlight has a integeated subscription system in v1b and a complete store system in v2 so there is no need for whmcs
+
