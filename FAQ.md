@@ -10,3 +10,6 @@ Do i need to install a webserver in order to use moonlight?
 Does moonlight support WHMCS?
 > No. WHMCS is a old and unperformant software we do not want to support. Moonlight has a integeated subscription system in v1b and a complete store system in v2 so there is no need for whmcs
 
+How do i create an admin account?
+> You need to register within 15 minutes on a fresh instance to get an admin account 
+
