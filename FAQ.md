@@ -16,3 +16,6 @@ How do i create an admin account?
 Where is the config file and resources located?
 > On a standard instance of moonlight all data is in the docker volume called "moonlight". The volume is in `/var/lib/docker/volumes/moonlight/_data`. So the config file is located at `/var/lib/docker/volumes/moonlight/_data/configs/config.json`
 
+How to restart moonlight?
+> If you change a config option or change something simular thing you need to restart the moonlight container. You can do that by executing following command: `docker restart moonlight`
+
