@@ -7,7 +7,7 @@ Before you go and start installing moonlight please make sure to meet following 
 * 2 Cores
 * Minimum 1GB of RAM
 * Minimum 20GB of Diskspace
-* Virtualisation support (with supports docker)
+* Virtualisation support (with supports docker) (p.e KVM)
 
 ## Installation method: Installer
 
