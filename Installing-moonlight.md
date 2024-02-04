@@ -26,6 +26,7 @@ The installer will guide you through the installation. Please keep in mind follo
 * If you dont have a mysql database, use moonlights integrated one by selecting it in the installer
 * Do **not** just exit the installation while its running, this may result in bugged states of moonlight
 * If the installer exists with "Saving config." the installer has finished and your instance should be ready in a few seconds
+* Select canary if you want to use https
 
 ## Installation method: Manual
 
