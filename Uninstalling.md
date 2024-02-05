@@ -1,5 +1,4 @@
-In order to uninstall moonlight, you need to run following commands. P
-lease keep in mind that all your moonlight data will be deleted.
+In order to uninstall moonlight, you need to run following commands. Please keep in mind that all your moonlight data will be deleted.
 
 ```bash
 # Moonlight (beta/canary)
